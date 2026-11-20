@@ -6,17 +6,6 @@ href="https://tordies.straw.page">straw</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 href="https://zyo.lol/kenodaztt">zyo</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a
  ![png]> 
-<img <p align="center">
-
-![png](https://i.postimg.cc/wxt9Hs2p/Khong-Co-Tieu-De1107-20261016033114.png) 
-
-![png](https://i.postimg.cc/Qx1sKGRC/Khong-Co-Tieu-De1111-20261016033233.png)
-
-![png](https://i.postimg.cc/vH166Bvk/Khong-Co-Tieu-De1108-20261016031344.png)
-
-![png](https://i.postimg.cc/MHzH3Zkj/Khong-Co-Tieu-De1109-20261016032651.png)
-
-![png](https://i.postimg.cc/8cypyhmN/Khong-Co-Tieu-De1110-20261016032715.png)
-
+<img width="536" height="301" alt="2285" src="https://github.com/user-attachments/assets/d2ba1973-2b25-463c-b500-ea7e10c2be7b" />
 
 
