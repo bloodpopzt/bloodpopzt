@@ -6,5 +6,6 @@ href="https://tordies.straw.page">straw</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 href="https://zyo.lol/kenodaztt">zyo</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a
 ![png]
-<img width="703" height="924" alt="2469" src="https://github.com/user-attachments/assets/e4f60095-aa57-46ba-9a01-15a086486caa" />
+![Uploading 2285.gif…]()
+
 
