@@ -5,4 +5,4 @@ href="https://tordies.straw.page">straw</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a
 href="https://zyo.lol/kenodaztt">zyo</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-<img width="536" height="301" alt="2284" src="https://github.com/user-attachments/assets/ccf938e8-36b1-4871-9cb1-2b840df4d2a5" />
+![png]( https://cdn.phototourl.com/anon/2026-12-09-d1103d2e-2582-4486-a2af-3a55862a5f63.png)
